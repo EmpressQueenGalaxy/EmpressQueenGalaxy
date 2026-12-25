@@ -8,7 +8,7 @@ Desarrolladora de software · Aprendiz de videojuegos · Amante de los gatitos
 
 [**🎮 Entrar a Cat Quest — juega con mi gatito**](https://empressqueengalaxy.github.io/EmpressQueenGalaxy/)
 
-![Gatito pixelado](assets/cat.gif)
+![Gatito pixelado](assets/cat-walk-forward.gif)
 
 </div>
 
@@ -27,7 +27,7 @@ C++ · Scala · Kotlin · Android · Git · Godot · Figma
 ## 🐾 Huellitas de código
 
 <!-- CONTRIBUTIONS:BEGIN -->
-![Gatito recorriendo contribuciones públicas](assets/contributions.gif)
+![Gatito recorriendo contribuciones públicas](assets/contributions-walk-forward.gif)
 <!-- CONTRIBUTIONS:END -->
 
 [Ver todas mis contribuciones en GitHub](https://github.com/EmpressQueenGalaxy)

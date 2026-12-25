@@ -23,9 +23,8 @@ def make():
     d.text((360,100),'CAT QUEST',font=f,fill='#373040',anchor='mm')
     im.save(out/'banner.png')
     frames=[]
-    for i in range(36):
-        pos=i if i<18 else 35-i
-        img=Image.new('RGB',(200,100),'#ffd2a2');a=ImageDraw.Draw(img);a.rectangle((12,84,188,88),fill='#da9887');cat(a,18+6*pos,16,i%2,blink=i in (12,30),scale=2,face_right=i<18)
+    for i,x in enumerate(range(198,-73,-4)):
+        img=Image.new('RGB',(200,100),'#ffd2a2');a=ImageDraw.Draw(img);a.rectangle((12,84,188,88),fill='#da9887');cat(a,x,16,i%2,blink=i%23==12,scale=2,face_right=False)
         frames.append(img)
-    frames[0].save(out/'cat.gif',save_all=True,append_images=frames[1:],duration=100,loop=0)
+    frames[0].save(out/'cat-walk-forward.gif',save_all=True,append_images=frames[1:],duration=90,loop=0)
 if __name__=='__main__':make()
