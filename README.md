@@ -2,7 +2,7 @@
 
 ![Cat Quest](assets/banner.png)
 
-# ¡Hola! Soy EmpressQueenGalaxy 🐾
+# ¡Hola! 🐾
 
 Desarrolladora de software · Aprendiz de videojuegos · Amante de los gatitos
 

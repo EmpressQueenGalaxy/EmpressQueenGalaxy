@@ -2,8 +2,9 @@ from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 import math
 out=Path(__file__).parent
-def cat(draw,x,y,step=0,blink=False,scale=2):
+def cat(draw,x,y,step=0,blink=False,scale=2,face_right=False):
     def r(a,b,w,h,color):
+        if face_right: a=36-a-w
         draw.rectangle((x+a*scale,y+b*scale,x+(a+w)*scale-1,y+(b+h)*scale-1),fill=color)
     B='#151622';D='#292b3e';P='#df9189'
     r(27,10,5,16,B);r(31,5+step,5,13,B);r(31,1+step,4,6,B)
@@ -18,12 +19,13 @@ def make():
     im=Image.new('RGB',(720,200),'#ffd2a2');d=ImageDraw.Draw(im)
     for x in range(0,720,24):d.rectangle((x,0,x+10,10),fill='#d99588');d.rectangle((x,189,x+10,199),fill='#d99588')
     cat(d,32,36,scale=4);cat(d,565,60,scale=3)
-    f=ImageFont.truetype('DejaVuSansMono-Bold.ttf',38);g=ImageFont.truetype('DejaVuSansMono.ttf',17)
-    d.text((190,56),'CAT QUEST',font=f,fill='#373040');d.text((190,112),'EmpressQueenGalaxy',font=g,fill='#895b6d');d.text((190,139),'CODE • CREATE • MEOW',font=g,fill='#895b6d')
+    f=ImageFont.truetype('DejaVuSansMono-Bold.ttf',48)
+    d.text((360,100),'CAT QUEST',font=f,fill='#373040',anchor='mm')
     im.save(out/'banner.png')
     frames=[]
-    for i in range(18):
-        img=Image.new('RGB',(200,100),'#ffd2a2');a=ImageDraw.Draw(img);a.rectangle((12,84,188,88),fill='#da9887');cat(a,18+6*i,16,i%2,blink=i==12,scale=2)
+    for i in range(36):
+        pos=i if i<18 else 35-i
+        img=Image.new('RGB',(200,100),'#ffd2a2');a=ImageDraw.Draw(img);a.rectangle((12,84,188,88),fill='#da9887');cat(a,18+6*pos,16,i%2,blink=i in (12,30),scale=2,face_right=i<18)
         frames.append(img)
     frames[0].save(out/'cat.gif',save_all=True,append_images=frames[1:],duration=100,loop=0)
 if __name__=='__main__':make()

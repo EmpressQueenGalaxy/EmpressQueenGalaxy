@@ -18,7 +18,7 @@ for f in range(0,len(weeks)*2,2):
             n=day['contributionCount'];color=['#e9b7a0','#d6989d','#ab748f','#80536e','#503b58'][0 if n==0 else 1 if n<=2 else 2 if n<=5 else 3 if n<=9 else 4]
             a=18+i*12;b=28+day['weekday']*12
             d.rectangle((a,b,a+9,b+9),fill=color)
-    cat(d,min(w-38,8+f*6),111,step=f%3==0,scale=1)
+    cat(d,min(w-38,8+f*6),111,step=f%3==0,scale=1,face_right=True)
     frames.append(im)
 frames[0].save(root/'assets/contributions.gif',save_all=True,append_images=frames[1:],duration=110,loop=0)
 readme=root/'README.md';s=readme.read_text()
