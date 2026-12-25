@@ -27,7 +27,7 @@ C++ · Scala · Kotlin · Android · Git · Godot · Figma
 ## 🐾 Huellitas de código
 
 <!-- CONTRIBUTIONS:BEGIN -->
-El mapa animado se habilita cuando la primera ejecución del flujo de contribuciones finalice correctamente.
+![Gatito recorriendo contribuciones públicas](assets/contributions.gif)
 <!-- CONTRIBUTIONS:END -->
 
 [Ver todas mis contribuciones en GitHub](https://github.com/EmpressQueenGalaxy)
