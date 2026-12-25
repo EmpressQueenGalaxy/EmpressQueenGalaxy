@@ -37,3 +37,8 @@ for i,name in enumerate(names):
             if ch in colors:rect(xx+k*scale,yy+j*scale,scale,scale,colors[ch])
     text(x+45,132,name,14,ink,True)
 im.save(OUT/'skill-inventory.png')
+slugs=['cpp','scala','kotlin','android','git','godot','figma']
+for i,slug in enumerate(slugs):
+    x=15+i*99+(6 if i>=3 else 0)
+    im.crop((x,45,x+95,154)).save(OUT/f'skill-{slug}.png')
+
