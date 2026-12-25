@@ -14,7 +14,7 @@ Desarrolladora de software · Aprendiz de videojuegos · Amante de los gatitos
 
 ## ♡ Inventario de habilidades
 
-C++ · Scala · Kotlin · Android · Git · Godot · Figma
+![Inventario pixel art: C++, Scala, Kotlin, Android, Git, Godot y Figma](assets/skill-inventory.png)
 
 ## ✦ Misiones
 
