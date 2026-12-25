@@ -1,6 +1,6 @@
 <div align="center">
 
-![Cat Quest](assets/banner.png)
+![Cat Quest — gatitos respirando con corazones pixelados](assets/banner-breathing-hearts.gif)
 
 # ¡Hola! 🐾
 
